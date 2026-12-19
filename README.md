@@ -24,6 +24,7 @@
 
 * [FoodData Central (USDA)](https://fdc.nal.usda.gov/) - The definitive scientific source for food and nutrient data from the United States.
 * [Food.com Recipes and Interactions](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions) - A massive dataset of 230k+ recipes and 1.1M+ reviews (perfect for recommender systems).
+* [Japanese Tea Brewing, Caffeine & Cultivar Open Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - Verified CC-BY-4.0 CSV/JSON dataset of 96 rows covering Japanese tea brewing ratios, MAFF/MEXT/USDA/CSPI caffeine & L-theanine benchmarks, 22 tea cultivars, and matcha latte scaling formulas.
 * [Recipe Box](https://github.com/dpapathanasiou/recipes) - A clean, stable collection of thousands of cooking recipes in structured JSON format.
 
 ## Open Source Projects
